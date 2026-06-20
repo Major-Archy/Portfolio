@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Christian Koikai — Full-Stack Developer & UI/UX Designer. Building digital experiences that blend functionality, aesthetics, and business value." />
+  <meta name="keywords" content="Full-Stack Developer, UI/UX Designer, Web Development, Kenya, Christian Koikai" />
+  <meta name="author" content="Christian Koikai" />
+  <meta property="og:title" content="Christian Koikai — Full-Stack Developer & UI/UX Designer" />
+  <meta property="og:description" content="Building digital experiences that blend functionality, aesthetics, and business value." />
+  <meta property="og:type" content="website" />
+  <title>Christian Koikai — Full-Stack Developer & UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">CK</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Christian Koikai home">CK</a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="hero-container">
+      <div class="hero-left">
+        <p class="hero-eyebrow reveal">Full-Stack Developer &amp; UI/UX Designer</p>
+        <h1 class="hero-name reveal">
+          <span class="hero-first">CHRISTIAN</span>
+          <span class="hero-last gold-text">KOIKAI</span>
+        </h1>
+        <p class="hero-desc reveal">
+          I design and develop modern digital products that solve real business problems. From e-commerce platforms to business websites, I combine clean code, thoughtful UX, and scalable architecture to create experiences users love.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-gold">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-right reveal">
+        <div class="portrait-card" aria-label="Portrait placeholder">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <div class="portrait-icon" aria-hidden="true">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="32" cy="22" r="12" stroke="#D4AF37" stroke-width="1.5"/>
+                  <path d="M8 56c0-13.255 10.745-24 24-24s24 10.745 24 24" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="portrait-label">Professional Photo</p>
+              <p class="portrait-sublabel">Coming Soon</p>
+            </div>
+          </div>
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <div class="portrait-corner tl" aria-hidden="true"></div>
+          <div class="portrait-corner tr" aria-hidden="true"></div>
+          <div class="portrait-corner bl" aria-hidden="true"></div>
+          <div class="portrait-corner br" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll</span>
+    </div>
+    <div class="hero-bg-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-bg-orb hero-orb-2" aria-hidden="true"></div>
+  </section>
+
+  <!-- ========== STATISTICS ========== -->
+  <section class="stats" id="stats" aria-label="Statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal" data-delay="0">
+          <div class="stat-number gold-text" data-target="3" data-suffix="+">0</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-card reveal" data-delay="100">
+          <div class="stat-number gold-text" data-target="100" data-suffix="%">0</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-card reveal" data-delay="200">
+          <div class="stat-number gold-text" data-target="24" data-suffix="h">0</div>
+          <div class="stat-label">Average Response Time</div>
+        </div>
+        <div class="stat-card reveal" data-delay="300">
+          <div class="stat-number gold-text" data-target="5" data-suffix="+">0</div>
+          <div class="stat-label">Years Learning &amp; Building</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about" aria-label="About Christian Koikai">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Background</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            I am a full-stack developer and UI/UX designer focused on creating elegant digital experiences.
+          </p>
+          <p class="about-body">
+            My work combines visual design, user-centered thinking, and modern web technologies to deliver products that are both beautiful and functional.
+          </p>
+          <p class="about-body">
+            I enjoy transforming complex ideas into intuitive interfaces while ensuring performance, accessibility, and scalability remain at the core of every project.
+          </p>
+        </div>
+        <div class="about-timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-year gold-text">Design</h3>
+              <p class="timeline-desc">User research, wireframing, and polished UI that serves real needs.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-year gold-text">Develop</h3>
+              <p class="timeline-desc">Clean, semantic code. Responsive, accessible, fast-loading pages.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-year gold-text">Deliver</h3>
+              <p class="timeline-desc">Products tested, optimized, and ready to create real business impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="skills" id="skills" aria-label="Skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Expertise</span>
+        <h2 class="section-title">What I Bring</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal" data-delay="0">
+          <div class="skill-group-header">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="8 6 2 12 8 18" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="skill-group-title">Development</h3>
+          </div>
+          <ul class="skill-tags" role="list">
+            <li class="skill-tag">HTML5</li>
+            <li class="skill-tag">CSS3</li>
+            <li class="skill-tag">JavaScript</li>
+            <li class="skill-tag">Responsive Design</li>
+            <li class="skill-tag">Front-End Development</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" data-delay="100">
+          <div class="skill-group-header">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#D4AF37" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="#D4AF37" stroke-width="1.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="skill-group-title">Design</h3>
+          </div>
+          <ul class="skill-tags" role="list">
+            <li class="skill-tag">UI Design</li>
+            <li class="skill-tag">UX Research</li>
+            <li class="skill-tag">Wireframing</li>
+            <li class="skill-tag">Mobile Design</li>
+            <li class="skill-tag">Accessibility</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" data-delay="200">
+          <div class="skill-group-header">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="#D4AF37" stroke-width="1.5"/></svg>
+            </div>
+            <h3 class="skill-group-title">Business</h3>
+          </div>
+          <ul class="skill-tags" role="list">
+            <li class="skill-tag">Project Management</li>
+            <li class="skill-tag">Client Communication</li>
+            <li class="skill-tag">Product Strategy</li>
+            <li class="skill-tag">Problem Solving</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects" id="projects" aria-label="Featured Projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card reveal" data-delay="0" aria-label="Sokogarden project">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-category">E-Commerce Platform</span>
+              <div class="project-links">
+                <a href="https://major-archy.github.io/sokogarden/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Live site for Sokogarden">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="15 3 21 3 21 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="10" y1="14" x2="21" y2="3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  Live
+                </a>
+                <a href="https://github.com/major-archy/sokogarden" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository for Sokogarden">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Sokogarden</h3>
+            <p class="project-desc">A modern online marketplace for gardening supplies designed to provide a seamless shopping experience.</p>
+            <ul class="project-features" role="list" aria-label="Project features">
+              <li>Product Catalog</li>
+              <li>Search &amp; Filtering</li>
+              <li>Shopping Cart</li>
+              <li>Responsive Design</li>
+              <li>Reviews System</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-card-glow" aria-hidden="true"></div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" data-delay="150" aria-label="Zeraya Electric & Plumbing project">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-category">Business Website</span>
+              <div class="project-links">
+                <a href="https://major-archy.github.io/Zeraya-Electric-Plumbing/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Live site for Zeraya Electric & Plumbing">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="15 3 21 3 21 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="10" y1="14" x2="21" y2="3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  Live
+                </a>
+                <a href="https://github.com/major-archy/Zeraya-Electric-Plumbing" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository for Zeraya Electric & Plumbing">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Zeraya Electric &amp; Plumbing</h3>
+            <p class="project-desc">A professional online presence built for a service business to increase visibility and customer engagement.</p>
+            <ul class="project-features" role="list" aria-label="Project features">
+              <li>Service Showcase</li>
+              <li>Project Portfolio</li>
+              <li>Contact Integration</li>
+              <li>Mobile Optimization</li>
+              <li>Business Branding</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-card-glow" aria-hidden="true"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="process" id="process" aria-label="My Process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Methodology</span>
+        <h2 class="section-title">My Process</h2>
+      </div>
+      <div class="process-grid">
+
+        <div class="process-step reveal" data-delay="0">
+          <div class="process-number playfair gold-text" aria-hidden="true">01</div>
+          <div class="process-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#D4AF37" stroke-width="1.5"/><path d="m21 21-4.35-4.35" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="process-title">Discover</h3>
+          <p class="process-desc">Research business goals and user needs to frame the right problem.</p>
+        </div>
+
+        <div class="process-step reveal" data-delay="100">
+          <div class="process-number playfair gold-text" aria-hidden="true">02</div>
+          <div class="process-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#D4AF37" stroke-width="1.5"/><path d="M7 8h10M7 12h6M7 16h8" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="process-title">Design</h3>
+          <p class="process-desc">Create wireframes and polished user experiences grounded in real intent.</p>
+        </div>
+
+        <div class="process-step reveal" data-delay="200">
+          <div class="process-number playfair gold-text" aria-hidden="true">03</div>
+          <div class="process-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="8 6 2 12 8 18" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="process-title">Develop</h3>
+          <p class="process-desc">Build scalable, responsive solutions with clean and maintainable code.</p>
+        </div>
+
+        <div class="process-step reveal" data-delay="300">
+          <div class="process-number playfair gold-text" aria-hidden="true">04</div>
+          <div class="process-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="process-title">Deliver</h3>
+          <p class="process-desc">Optimize, test thoroughly, and launch with confidence.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY WORK WITH ME ========== -->
+  <section class="why" id="why" aria-label="Why Work With Me">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">The Difference</span>
+        <h2 class="section-title">Why Work With Me</h2>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card reveal" data-delay="0">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="why-title">Quality First</h3>
+          <p class="why-desc">Every pixel and every line of code meets a high standard before it ships.</p>
+        </div>
+
+        <div class="why-card reveal" data-delay="60">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="why-title">Communication</h3>
+          <p class="why-desc">Clear updates throughout the project. No surprises, no radio silence.</p>
+        </div>
+
+        <div class="why-card reveal" data-delay="120">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#D4AF37" stroke-width="1.5"/><polyline points="12 6 12 12 16 14" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="why-title">Responsiveness</h3>
+          <p class="why-desc">Fast replies, quick turnarounds, and respect for your timeline.</p>
+        </div>
+
+        <div class="why-card reveal" data-delay="180">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="why-title">Innovation</h3>
+          <p class="why-desc">Modern approaches, fresh thinking, and solutions that move the needle.</p>
+        </div>
+
+        <div class="why-card reveal" data-delay="240">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="why-title">Scalability</h3>
+          <p class="why-desc">Built to grow with your business — not just for today's requirements.</p>
+        </div>
+
+        <div class="why-card reveal" data-delay="300">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M18 8h1a4 4 0 0 1 0 8h-1" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="6" y1="1" x2="6" y2="4" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="1" x2="10" y2="4" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/><line x1="14" y1="1" x2="14" y2="4" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="why-title">Support</h3>
+          <p class="why-desc">Post-launch care to keep your product running smoothly over time.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials" aria-label="Testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Social Proof</span>
+        <h2 class="section-title">Client Voices</h2>
+      </div>
+      <div class="testimonials-placeholder reveal" role="status" aria-live="polite">
+        <div class="testimonials-inner">
+          <div class="testimonials-quote-icon" aria-hidden="true">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z" stroke="#D4AF37" stroke-width="1.5"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" stroke="#D4AF37" stroke-width="1.5"/></svg>
+          </div>
+          <p class="testimonials-coming">Client testimonials coming soon.</p>
+          <p class="testimonials-sub">Real words from real clients — watch this space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact" aria-label="Contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h2 class="section-title">Let's Build Something Great</h2>
+        <p class="section-subtitle">Have a project, startup, or business idea? Let's discuss how we can bring it to life.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-cards reveal">
+          <a href="christiansankan@gmail.com" class="contact-card" aria-label="Send email">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Email</p>
+              <p class="contact-card-value">hello@christiankoikai.dev</p>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/christian koikai" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit LinkedIn profile">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="#D4AF37" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">LinkedIn</p>
+              <p class="contact-card-value">Christian Koikai</p>
+            </div>
+          </a>
+          <a href="https://github.com/major-archy" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit GitHub profile">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">GitHub</p>
+              <p class="contact-card-value">major-archy</p>
+            </div>
+          </a>
+          <a href="tel:+254799888606" class="contact-card" aria-label="Call by phone">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.19-1.19a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Phone</p>
+              <p class="contact-card-value">+254 799 888 606</p>
+            </div>
+          </a>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-group">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="project" class="form-label">Project Type</label>
+            <select id="project" name="project" class="form-input form-select" required>
+              <option value="" disabled selected>Select project type</option>
+              <option value="ecommerce">E-Commerce Platform</option>
+              <option value="business">Business Website</option>
+              <option value="webapp">Web Application</option>
+              <option value="design">UI/UX Design</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." required rows="5"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">
+            Send Message
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><polygon points="22 2 15 22 11 13 2 9 22 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo gold-text">CK</span>
+          <p class="footer-name">Christian Koikai</p>
+          <p class="footer-role">Full-Stack Developer • UI/UX Designer</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about" class="footer-link">About</a>
+          <a href="#skills" class="footer-link">Skills</a>
+          <a href="#projects" class="footer-link">Projects</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </nav>
+        <div class="footer-social" aria-label="Social links">
+          <a href="https://github.com/major-archy" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/christiankoikai" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Christian Koikai. All Rights Reserved.</p>
+        <p class="footer-tagline">Building digital experiences that blend functionality, aesthetics, and business value.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><polyline points="18 15 12 9 6 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
